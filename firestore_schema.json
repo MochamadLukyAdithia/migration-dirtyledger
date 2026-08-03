@@ -1,0 +1,677 @@
+{
+  "_readme": "Struktur ini mewakili koleksi Firestore. 'episodes' adalah collection, tiap key di bawahnya (episode_1, dst) adalah document ID, 'levels' di dalamnya adalah subcollection. Field '_readme' dan '_note' JANGAN diimport, cuma catatan buat kamu.",
+  "episodes": {
+    "episode_1": {
+      "title": "The Missing CFO",
+      "order": 1,
+      "mission_text": "[b]MISSION INSTRUCTIONS[/b]\nCase: The Missing CFO\n\nChief Financial Officer (CFO) dari Aruna Consulting Group menghilang secara misterius beberapa hari sebelum laporan keuangan tahunan dipublikasikan. Di saat yang sama, ditemukan sejumlah transaksi mencurigakan yang mengindikasikan adanya fraud besar.\n\nSebagai detektif Financial Integrity Bureau (FIB), tugasmu adalah mengungkap kebenaran dengan menyelesaikan tiga misteri:\n🔍 Mystery 1: The Hidden Loss.\n📑 Mystery 2: The Rejected Signature.\n⚖️ Mystery 3: The Boardroom Night.\n\nEvery clue matters. Follow the Money. Reveal the Truth.",
+      "levels": {
+        "level_1": {
+          "title": "The Hidden Loss",
+          "order": 1,
+          "level_menu_card": {
+            "misteri_label": "Misteri 1",
+            "gambar_kotak_level": "res://assets/ui_level/card/level_1_card.png",
+            "_note": "ASUMSI: path gambar kartu (texture normal TextureButton di level menu). Sesuaikan dengan nama file asset asli kamu. 'misteri_label' dipakai buat teks_judul saat kotak diklik/dibuka (overlay)."
+          },
+          "background": "res://assets/bg_level/chapter_1/level/bg_level1.jpg",
+          "narration_intro": [
+            "THE HIDDEN LOSS\n\nPenugasan pertama Anda tampak seperti investigasi biasa.\n\nSeorang Chief Financial Officer mengundurkan diri secara mendadak setelah audit internal menemukan ketidaksesuaian transaksi bernilai miliaran Artha. Namun semakin dalam Anda menyelidiki, semakin jelas bahwa kasus ini bukanlah awal dari sebuah krisis. Melainkan gejala dari sesuatu yang jauh lebih besar. Sesuatu yang berpotensi mengguncang fondasi ekonomi Arthaloka.\n\nDan jika tidak dihentikan... Kemakmuran yang dibangun selama puluhan tahun dapat runtuh dalam hitungan bulan.\n\nSelamat datang di Financial Integrity Bureau.\n\nKasus pertama Anda dimulai sekarang."
+          ],
+          "dialogue": {
+            "intro": [
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "FIB Headquarters, Mahartha. Sebuah kasus besar baru saja mendarat di meja divisi akuntansi forensik.",
+                "bgm": "res://assets/bgm/bgm_pagekasus.mp3",
+                "background": "res://assets/bg_level/bg_dialog.jpg"
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/satria/satria.png",
+                "text": "Selamat datang di divisi forensik, [Username]. Jangan tegang begitu. Kasus pertamamu sudah menunggu: The Vanishing CFO."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/satria/satria.png",
+                "text": "Aditya Pramana, CFO Surya Dynamics, menghilang tanpa jejak tepat sebelum laporan keuangan terbit. Di game ini, angka tidak pernah bohong. Cari jejaknya di angka."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/wilson/wilson.png",
+                "text": "Tim saya sudah mengamankan TKP pertama, Ruang Keuangan mereka. [Username], kamu ikut saya ke lokasi."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/wilson/wilson.png",
+                "text": "Ruangan ini berantakan sekali semenjak CFO mereka hilang. Pintar-pintar memilih barang, [Username]. Fokus ke dokumen akuntansi yang janggal, terutama Laporan Laba Rugi dan Log Jurnal."
+              },
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "Wilson memberikan briefing tugas pada Satria",
+                "background": "res://assets/bg_level/chapter_1/dialog/cg1.jpg"
+              },
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "dengan begini, perjalanan mencari penyebab awal hilangnya CFO, dimulai"
+              }
+            ],
+            "guide": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/wilson/wilson.jpg",
+                "text": "Bagus! Dua laporan laba rugi dengan angka berbeda dan jurnal dadakan ini kelihatan sangat mencurigakan."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/wilson/wilson.jpg",
+                "text": "Kita tidak bisa menganalisis ini sendirian. Bawa bukti-bukti ini ke Angela di lab forensik digital sekarang."
+              }
+            ],
+            "analysis_intro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Ah, detektif baru kita membawa mainan baru. Sini, biar kuperiksa dokumen-dokumen ini di sistem komputer forensik."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Proses dekripsi dan pencocokan data ini butuh waktu beberapa menit. Kamu bisa klik tombol analisis dan sistemku akan mencatat progressnya."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Tinggalkan saja kalau kamu mau, aku akan beri tahu lewat notifikasi kalau sistem selesai menganalisis."
+              }
+            ],
+            "analysis_outro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Analisis selesai! Lihat ini, jurnal fiktif ₣25 juta ini ternyata di-bypass lewat komputer ruang CFO."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Tapi anehnya, ada log error yang menunjukkan penolakan akses dari komputer Kepala Staf Akuntansi sebelumnya."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "(Lewat komunikator) Kerja bagus, Angela. [Username], ini petunjuk berharga."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Wilson! Jemput Kepala Staf Akuntansi. Kita butuh jawaban dari dia sekarang juga."
+              }
+            ],
+            "suspect_intro": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Kita sudah berada di Ruang Interogasi. Di depanmu adalah Kepala Staf Akuntansi."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Gunakan hasil analisis Angela tadi untuk menekan dia. Kita harus tahu siapa yang memaksa memasukkan jurnal fiktif itu!"
+              }
+            ]
+          },
+          "items": [
+            {
+              "id": "slip_bonus_direksi",
+              "nama_barang": "Slip Bonus Direksi",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Slip Bonus Direksi.png",
+              "position": {
+                "x": 433,
+                "y": 487
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            },
+            {
+              "id": "catatan_tangan",
+              "nama_barang": "Catatan Tangan",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Catatan Tangan.png",
+              "position": {
+                "x": 888,
+                "y": 422.00003
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            },
+            {
+              "id": "laporan_keuangan",
+              "nama_barang": "Laporan Keuangan",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Laporan Keuangan.png",
+              "position": {
+                "x": 973,
+                "y": 494.00003
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            },
+            {
+              "id": "memo_audit",
+              "nama_barang": "Memo Audit",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Memo Audit.png",
+              "position": {
+                "x": 80.00001,
+                "y": 548
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            },
+            {
+              "id": "slip_bonus_perjalanan",
+              "nama_barang": "Slip Bonus Perjalanan",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Slip Perjalanan Dinas.png",
+              "position": {
+                "x": 271,
+                "y": 437
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            },
+            {
+              "id": "anggaran_renovasi_rapat",
+              "nama_barang": "Anggaran Renovasi Rapat",
+              "gambar_barang": "",
+              "position": {
+                "x": 167,
+                "y": 612
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              },
+              "_note": "gambar_barang kosong di tscn asli, belum ada texture ExtResource"
+            },
+            {
+              "id": "laporan_tagihan_listrik",
+              "nama_barang": "Laporan Tagihan Listrik",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Laporan Tagihan Listrik.png",
+              "position": {
+                "x": 535.00006,
+                "y": 405.00003
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            },
+            {
+              "id": "jurnal_penyesuaian",
+              "nama_barang": "Jurnal Penyesuaian",
+              "gambar_barang": "res://assets/barang/chapter1/level1/Jurnal Penyesuaian.png",
+              "position": {
+                "x": 732,
+                "y": 451
+              },
+              "scale": {
+                "x": 0.9024035,
+                "y": 0.8972223
+              }
+            }
+          ],
+          "kesimpulan": {
+            "title": "The Hidden Loss",
+            "description": "Semua bukti telah terkumpul. Terdapat dua versi laporan laba rugi dengan selisih ₣25.000.000. Ditambah dengan temuan jurnal penyesuaian mendadak, memo audit yang diabaikan, dan catatan keraguan dari CFO sendiri. Berdasarkan petunjuk-petunjuk ini, apa kesimpulanmu mengenai arti selisih ₣25 juta tersebut?",
+            "options": [
+              {
+                "id": "kesalahan_pencatatan_biasa",
+                "title": "Kesalahan Pencatatan Biasa",
+                "description": "Hanya human error atau kelalaian administratif saat memasukkan data keuangan.",
+                "bintang": 0
+              },
+              {
+                "id": "perubahan_kebijakan_akuntansi",
+                "title": "Perubahan Kebijakan Akuntansi",
+                "description": "Efek dari penyesuaian standar akuntansi baru yang belum sepenuhnya diterapkan.",
+                "bintang": 0
+              },
+              {
+                "id": "indikasi_manipulasi_laba",
+                "title": "Indikasi Manipulasi Laba",
+                "description": "Ada pihak yang sengaja merekayasa laporan untuk menyembunyikan angka sebenarnya.",
+                "bintang": 3,
+                "_note": "ASUMSI: jawaban paling tepat sesuai alur cerita chapter_1.analysis_outro. Tolong dikonfirmasi & sesuaikan nilai bintangnya."
+              },
+              {
+                "id": "penggelapan_oleh_cfo",
+                "title": "Penggelapan oleh CFO",
+                "description": "CFO secara diam-diam mencuri dan menggelapkan dana tersebut untuk kepentingan pribadi.",
+                "bintang": 1,
+                "_note": "ASUMSI: masih nyerempet arah yang benar (ada kecurangan) tapi salah pelaku, jadi dikasih bintang lebih rendah dari jawaban terbaik."
+              }
+            ]
+          },
+          "reward": {
+            "bintang": 3,
+            "coin": 100
+          }
+        },
+        "level_2": {
+          "title": "The Rejected Signature",
+          "order": 2,
+          "level_menu_card": {
+            "misteri_label": "Misteri 2",
+            "gambar_kotak_level": "res://assets/ui_level/card/level_2_card.png",
+            "_note": "ASUMSI: path gambar kartu (texture normal TextureButton di level menu). Sesuaikan dengan nama file asset asli kamu. 'misteri_label' dipakai buat teks_judul saat kotak diklik/dibuka (overlay)."
+          },
+          "background": "res://assets/bg_level/chapter_2/level/bg_level2.jpg",
+          "narration_intro": [],
+          "dialogue": {
+            "intro": [
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "Setelah mendapat kesaksian dari Kepala Staf Akuntansi, tim bergerak menuju lantai atas.",
+                "bgm": "res://assets/bgm/bgm_pagekasus.mp3"
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "CFO tidak mungkin memasukkan jurnal fiktif lalu marah sendiri sampai menghilang. Pasti ada orang lain yang memakai komputernya."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Garis polisi sudah kubuka. Ini Ruang Kerja CFO. Cari tahu apa tindakan terakhir CFO di ruangan ini sebelum dia kabur."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Periksa komputernya untuk mencari dokumen laporan final, dan coba cek log server emailnya. Pasti ada jejak digital yang tertinggal."
+              }
+            ],
+            "guide": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Kerja bagus, [Username]. Kamu menemukan dokumen final tanpa tanda tangan dan log email keluar yang mencurigakan."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Bawa kembali data ini ke Angela. Kita perlu tahu ke mana email penolakan itu dikirim."
+              }
+            ],
+            "analysis_intro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Kembali lagi? Bagus, taruh log server dan file dokumen itu di meja. Aku akan mulai mengekstrak tujuannya."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Klik analisis seperti biasa. Data server ini agak terenkripsi, jadi mungkin butuh waktu sedikit lebih lama."
+              }
+            ],
+            "analysis_outro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Ini mengejutkan. CFO menolak tanda tangan dan mengirim laporan penolakan resmi ke Divisi Legal pada jam 20.00 WIB malam itu."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Tapi anehnya, email itu ditandai sebagai 'Archived without Action' oleh Manajer Legal. Mereka sengaja memblokir dan menutupinya!"
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Mereka menutupi jejak... Wilson, panggil Manajer Divisi Legal sekarang. Kita harus membongkar alibinya."
+              }
+            ],
+            "suspect_intro": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Manajer Divisi Legal sudah duduk di dalam. Wajahnya terlihat pucat."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "[Username], tanyakan kenapa dia menahan memo penolakan itu. Pasti ada perintah dari atasan yang lebih tinggi."
+              }
+            ]
+          },
+          "items": [],
+          "kesimpulan": {
+      "title": "The Rejected Signature",
+      "description": "Laporan final sudah di ambang batas publikasi dalam 72 jam, namun kolom tanda tangan CFO masih dibiarkan kosong. Berbekal temuan email penolakan, draf revisi yang diabaikan, dan permohonan penghentian rilis, apa alasan sesungguhnya di balik aksi boikot sang CFO?",
+      "options": [
+        {
+          "id": "menemukan_kejanggalan_material",
+          "title": "Menemukan Kejanggalan Material",
+          "description": "CFO mendeteksi adanya manipulasi data yang sangat fatal, sehingga ia dengan tegas menolak melegitimasi laporan kotor tersebut demi integritasnya.",
+          "bintang": 5,
+          "_note": "ASUMSI: Jawaban paling tepat dan akurat sesuai dengan clue email penolakan dan draf revisi."
+        },
+        {
+          "id": "konflik_internal_manajemen",
+          "title": "Konflik Internal Manajemen",
+          "description": "Terjadi pergesekan ego dan perselisihan panas dengan CEO yang membuat CFO sengaja menahan persetujuannya sebagai bentuk protes.",
+          "bintang": 3,
+          "_note": "ASUMSI: Masuk akal dalam konteks drama korporat, namun tidak didukung penuh oleh bukti yang mengarah pada integritas laporan."
+        },
+        {
+          "id": "taktik_penundaan_pasar",
+          "title": "Taktik Penundaan Pasar",
+          "description": "Sebuah manuver sengaja untuk menunda rilis laporan demi mengendalikan sentimen publik dan mendongkrak harga saham sementara waktu.",
+          "bintang": 2,
+          "_note": "ASUMSI: Spekulasi motif finansial, namun melenceng dari bukti utama yang menunjukkan CFO ingin menghentikan publikasi, bukan menundanya demi untung."
+        },
+        {
+          "id": "kelalaian_administratif",
+          "title": "Kelalaian Administratif",
+          "description": "Murni akibat keteledoran CFO yang lupa menyelesaikan proses persetujuan sebelum bergegas meninggalkan kantor.",
+          "bintang": 0,
+          "_note": "ASUMSI: Jawaban jebakan yang sepenuhnya salah karena mengabaikan clue penolakan aktif dari CFO."
+        }
+      ]
+    },
+          "reward": {
+            "bintang": 3,
+            "coin": 100
+          },
+          "_note": "items & kesimpulan belum di-provide untuk level ini, isi menyusul pakai format sama seperti level_1"
+        },
+        "level_3": {
+          "title": "The Boardroom Night",
+          "order": 3,
+          "level_menu_card": {
+            "misteri_label": "Misteri 3",
+            "gambar_kotak_level": "res://assets/ui_level/card/level_3_card.png",
+            "_note": "ASUMSI: path gambar kartu (texture normal TextureButton di level menu). Sesuaikan dengan nama file asset asli kamu. 'misteri_label' dipakai buat teks_judul saat kotak diklik/dibuka (overlay)."
+          },
+          "background": "res://assets/bg_level/chapter_3/level/bg_level3.jpg",
+          "narration_intro": [],
+          "dialogue": {
+            "intro": [
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "Kesaksian Manajer Legal mengarahkan tim pada sebuah rapat darurat rahasia yang tidak pernah tercatat.",
+                "bgm": "res://assets/bgm/bgm_pagekasus.mp3"
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Ini dia, Ruang Rapat Direksi atau Boardroom. Manajer Legal bilang notulen rapat malam itu dibumihanguskan."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Ruangan ini memang terlihat sudah disterilkan. Tapi mereka tidak bisa mengakali ahli forensik kita."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Cari blind spot dari pembersihan mereka, [Username]. Fokus ke sistem rekaman CCTV lorong dan backup audio dari mikrofon meja rapat."
+              }
+            ],
+            "guide": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Ketemu! File backup CCTV dan potongan rekaman audio ini pasti terlewat oleh mereka."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Ini bukti krusial. Bawa langsung ke Angela untuk dibersihkan noise-nya. Kita harus tahu siapa yang menekan CFO malam itu."
+              }
+            ],
+            "analysis_intro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "CCTV dan potongan audio? Ini favoritku. Taruh di sini, aku akan menjalankan algoritma pembersihan noise dan voice match."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Proses ini akan memakan waktu lumayan lama. Mulai analisisnya dan biarkan sistemku bekerja mencocokkan biometrik suara."
+              }
+            ],
+            "analysis_outro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Aku berhasil memulihkan audionya! Ada suara bentakan keras: 'Laporan ini harus tetap diterbitkan!'."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Dan hasil Voice Match forensik kita menunjukkan tingkat kecocokan 98%... Suara itu milik CEO PT Surya Dynamics."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Jadi dia dalang di balik tekanan ini. Ini saatnya, Wilson, jemput sang CEO. [Username], bersiaplah untuk konfrontasi terbesar kita."
+              }
+            ],
+            "suspect_intro": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "CEO sudah ada di ruang interogasi VIP. Dia terlihat arogan dan merasa tidak tersentuh hukum."
+              },
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "[Username], gunakan rekaman audio itu. Hancurkan keangkuhannya dan buat dia mengaku!"
+              }
+            ]
+          },
+          "items": [],
+         "kesimpulan": {
+      "title": "The Boardroom Night",
+      "description": "Sebuah rapat darurat tertutup tanpa secarik pun notulen berlangsung alot selama enam jam hingga menjelang tengah malam. Menggabungkan bocoran rekaman suara bernada desakan dan pesan pribadi CFO tentang harga diri, konspirasi apa yang sebenarnya memuncak di ruang direksi malam itu?",
+      "options": [
+        {
+          "id": "pemaksaan_legitimasi_laporan",
+          "title": "Pemaksaan Legitimasi Laporan",
+          "description": "CFO disudutkan dan ditekan habis-habisan oleh para petinggi perusahaan agar bersedia menutup mata dan memvalidasi laporan yang telah direkayasa.",
+          "bintang": 5,
+          "_note": "ASUMSI: Jawaban terbaik dan paling selaras dengan clue rekaman suara dan pesan penolakan CFO."
+        },
+        {
+          "id": "rencana_pemecatan_paksa",
+          "title": "Rencana Pemecatan Paksa",
+          "description": "Rapat tersebut berubah menjadi semacam sidang inkuisisi untuk melengserkan CFO karena sikapnya yang dianggap tidak lagi bisa diajak bekerja sama.",
+          "bintang": 3,
+          "_note": "ASUMSI: Memiliki benang merah dengan fakta bahwa CFO resign seminggu kemudian, namun ini adalah akibat, bukan topik utama rapat."
+        },
+        {
+          "id": "pembahasan_krisis_finansial",
+          "title": "Pembahasan Krisis Finansial",
+          "description": "Direksi sedang berada dalam mode panik dan berdebat panas mencari jalan keluar dari kondisi finansial perusahaan yang menukik tajam.",
+          "bintang": 2,
+          "_note": "ASUMSI: Logis untuk sebuah rapat darurat, namun gagal menjawab adanya konflik integritas yang dialami oleh CFO."
+        },
+        {
+          "id": "evaluasi_ekspansi_bisnis",
+          "title": "Evaluasi Ekspansi Bisnis",
+          "description": "Hanya sebuah diskusi rutin mengenai rencana proyek baru dan ekspansi pasar yang kebetulan berjalan terlalu alot.",
+          "bintang": 0,
+          "_note": "ASUMSI: Jawaban yang sama sekali tidak relevan dengan nuansa tegang (CCTV larut malam, audio desakan) dari petunjuk yang ada."
+        }
+      ]
+    },
+          "reward": {
+            "bintang": 3,
+            "coin": 100
+          },
+          "_note": "items & kesimpulan belum di-provide untuk level ini"
+        },
+        "level_4": {
+          "title": "Checkmate",
+          "order": 4,
+          "level_menu_card": {
+            "misteri_label": "Misteri 4",
+            "gambar_kotak_level": "res://assets/ui_level/card/level_4_card.png",
+            "_note": "ASUMSI: path gambar kartu (texture normal TextureButton di level menu). Sesuaikan dengan nama file asset asli kamu. 'misteri_label' dipakai buat teks_judul saat kotak diklik/dibuka (overlay)."
+          },
+          "background": "res://assets/bg_level/chapter_4/level/bg_level4.jpg",
+          "narration_intro": [],
+          "dialogue": {
+            "intro": [
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "Pengakuan CEO tentang adanya 'Jaringan BLN' mengubah arah investigasi. Saatnya menentukan akhir dari kasus ini.",
+                "bgm": "res://assets/bgm/bgm_pagekasus.mp3"
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Inilah momen penentuannya, [Username]. Kamu sudah mengumpulkan semua bagian puzzle dari kasus manipulasi ini."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Masuk ke Evidence Board. Hubungkan bukti manipulasi sistem, penolakan CFO, dan rekaman tekanan itu ke wajah pelakunya."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Kunci alibinya dan pastikan dia tidak bisa lari dari hukum!"
+              }
+            ],
+            "guide": [
+              {
+                "name": "Narator",
+                "portrait": "",
+                "text": "Pemain berhasil menghubungkan semua bukti kunci ke profil CEO. Skakmat."
+              }
+            ],
+            "analysis_intro": [
+              {
+                "name": "Wilson",
+                "portrait": "res://assets/character/bambang/bambang.webp",
+                "text": "Skakmat. CEO Surya Dynamics, Anda ditahan atas manipulasi laporan keuangan dan konspirasi kejahatan kerah putih."
+              }
+            ],
+            "analysis_outro": [
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Tunggu semuanya! Aku baru saja mendekripsi file tersembunyi dari komputer CEO yang disita."
+              },
+              {
+                "name": "Angela",
+                "portrait": "res://assets/character/bambang/Angela.webp",
+                "text": "Ada koordinat dengan sandi BLN-01. Ini... ini lokasi persembunyian CFO Aditya! Dia sengaja kabur untuk bersembunyi dari jaringan itu."
+              }
+            ],
+            "suspect_intro": [
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Luar biasa, [Username]. Kasus fraud-nya selesai dan tersangka utama sudah kita tangkap."
+              },
+              {
+                "name": "Satria",
+                "portrait": "res://assets/character/bambang/bambang1.png",
+                "text": "Tapi misteri hilangnya CFO baru saja dimulai. Siapkan dirimu, kita akan menjemputnya di Episode 2!"
+              }
+            ]
+          },
+          "items": [],
+          "kesimpulan": null,
+          "reward": {
+            "bintang": 5,
+            "coin": 250
+          },
+          "_note": "level penutup/evidence-board, mungkin tidak butuh 'items' & 'kesimpulan' bergaya sama seperti level 1-3, sesuaikan kalau gameplay-nya beda (evidence linking, bukan hidden object)"
+        }
+      }
+    },
+    "episode_2": {
+      "title": "TODO",
+      "order": 2,
+      "mission_text": "",
+      "levels": {}
+    }
+  },
+  "users": {
+    "example_user_id_123": {
+      "username": "PlayerOne",
+      "bintang": 12,
+      "energi": 4,
+      "energi_max": 5,
+      "coin": 350,
+      "last_energi_regen": "2026-07-27T09:00:00Z",
+      "created_at": "2026-07-20T10:00:00Z",
+      "updated_at": "2026-07-27T09:00:00Z",
+      "progress": {
+        "episode_1": {
+          "unlocked": true,
+          "levels": {
+            "level_1": {
+              "unlocked": true,
+              "completed": true,
+              "stars": 3,
+              "items_collected": [
+                "slip_bonus_direksi",
+                "catatan_tangan",
+                "laporan_keuangan"
+              ],
+              "kesimpulan_choice": "indikasi_manipulasi_laba",
+              "kesimpulan_bintang": 3
+            },
+            "level_2": {
+              "unlocked": true,
+              "completed": false,
+              "stars": 0,
+              "items_collected": [],
+              "kesimpulan_choice": null,
+              "kesimpulan_bintang": null
+            },
+            "level_3": {
+              "unlocked": false,
+              "completed": false,
+              "stars": 0,
+              "items_collected": [],
+              "kesimpulan_choice": null,
+              "kesimpulan_bintang": null
+            },
+            "level_4": {
+              "unlocked": false,
+              "completed": false,
+              "stars": 0,
+              "items_collected": [],
+              "kesimpulan_choice": null,
+              "kesimpulan_bintang": null
+            }
+          }
+        },
+        "episode_2": {
+          "unlocked": false,
+          "levels": {}
+        }
+      }
+    }
+  }
+}
